@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url("./imagesrc/backgroundforppp.png") no-repeat center center;
+    background-size: cover;
+    /* fits the screen */
+    height: 100vh;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.firstDiv {
+    width: 50%;
+    height: 100vh;
+    background-color: white;
+    opacity: 0.8;
+    position: relative;
+}
+
+.secondDiv {
+    width: 50%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+img {
+    width: 200px;
+    margin: 100px 0px 10px 100px;
+    border-radius: 50%;
+    border: rgb(61, 61, 61) 1px solid;
+}
+
+.name {
+    font-size: 37px;
+    font-weight: bolder;
+    margin: 0px 0px 10px 100px;
+}
+
+.description-name {
+    font-weight: bold;
+    margin: 0px 0px 50px 100px;
+}
+
+.forParagraph {
+    font-weight: bold;
+    width: 70%;
+    margin: 0px 0px 130px 100px;
+}
+
+a {
+    color: black;
+}
+
+a:hover {
+    color: white;
+}
+
+.icons {
+    display: inline-block;
+    cursor: pointer;
+}
+
+.insta {
+    font-size: 30px;
+    border: rgb(61, 61, 61) 2px solid;
+    border-radius: 50%;
+    margin: 0px 0px 10px 100px;
+    padding: 10px 13px 6px 13px;
+}
+
+.github,
+.linkin,
+.gmail {
+    font-size: 30px;
+    border: rgb(61, 61, 61) 2px solid;
+    border-radius: 50%;
+    padding: 10px 13px 6px 13px;
+}
+
+.icons:hover {
+    background-color: rgb(61, 61, 61);
+    color: white;
+    transition: 0.3s;
+}
